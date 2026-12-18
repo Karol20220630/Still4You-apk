@@ -1,7 +1,7 @@
 {
-  "versionCode": 254,
-  "versionName": "4.23.0",
-  "apk": "Still4You-4.23.0.apk",
-  "sha256": "88038a9fb0e3b3d4b08ae95807ca045c1ab5e3b383566df729d8672a72c7ac93",
-  "notes": "Dotknięcie lampek lub napisu „łączenie…” otwiera ekran POŁĄCZENIE. Napis na pustym wykresie mieści się w polu wykresu."
+  "versionCode": 255,
+  "versionName": "4.24.0",
+  "apk": "Still4You-4.24.0.apk",
+  "sha256": "638c78c8db985309291742f25d0ce1732ecfb776608a7653a18d046501fb15d7",
+  "notes": "Opóźniony start widoczny na wszystkich telefonach zdalnych; START w czasie odliczania: przerwij / czekaj / start teraz; kod QR jako obraz; pasek postępu zalewania."
 }
