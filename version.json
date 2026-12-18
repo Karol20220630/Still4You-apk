@@ -1,7 +1,7 @@
 {
-  "versionCode": 253,
-  "versionName": "4.22.0",
-  "apk": "Still4You-4.22.0.apk",
-  "sha256": "ca97a450931e30e1b0cf8dda7d1417d317cf64fbc69714043131c46acbf25106",
-  "notes": "Aktualizacja aplikacji z GitHuba (przycisk AKTUALIZACJA w INFORMACJE)."
+  "versionCode": 254,
+  "versionName": "4.23.0",
+  "apk": "Still4You-4.23.0.apk",
+  "sha256": "88038a9fb0e3b3d4b08ae95807ca045c1ab5e3b383566df729d8672a72c7ac93",
+  "notes": "Dotknięcie lampek lub napisu „łączenie…” otwiera ekran POŁĄCZENIE. Napis na pustym wykresie mieści się w polu wykresu."
 }
